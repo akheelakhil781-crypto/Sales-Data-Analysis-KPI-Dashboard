@@ -1,0 +1,4 @@
+Sales summary
+Total Revenue: 8,805.00
+Total Orders: 12
+Average Order Value: 733.75
