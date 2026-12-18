@@ -66,12 +66,28 @@ Follow [powerbi/README.md](powerbi/README.md) and [powerbi/dax_measures.md](powe
 No results are hard-coded in this project. Generate `reports/*_analysis.csv`, charts and KPI output using the real dataset, then record verified observations here. A demo run can demonstrate functionality only and must not be presented as real business performance.
 
 ## Screenshots
-Add genuine dashboard screenshots to `screenshots/` and link them here only after they are captured. No placeholders or fabricated images are included.
+The images below are generated analysis charts from the project workflow. They are not screenshots of an interactive Power BI dashboard or a committed `.pbix` file.
+
+### Monthly sales trend
+![Monthly sales trend](screenshots/monthly_sales_trend.png)
+
+### Regional sales
+![Regional sales](screenshots/region_sales.png)
+
+### Segment sales
+![Segment sales](screenshots/segment_sales.png)
+
+### Category profit
+![Category profit](screenshots/category_profit.png)
+
+### Top 10 products
+![Top 10 products](screenshots/top_10_products.png)
 
 ## Limitations
 - Kaggle data is not bundled and must be downloaded manually.
 - Synthetic demo data may not represent real Superstore distributions.
 - SQL import and Power BI operation require manual local tools and credentials.
+- The GitHub repository does not provide an interactive Power BI report; screenshots must be added for a visual dashboard preview.
 - Shipping KPIs are included only when required date columns are present and valid.
 
 ## Future improvements
